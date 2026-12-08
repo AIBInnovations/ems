@@ -17,6 +17,7 @@ yarn-error.log*
 pnpm-debug.log*
 
 # editor / os
+.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -28,4 +29,3 @@ pnpm-debug.log*
 
 # misc
 files.zip
-config.bat
